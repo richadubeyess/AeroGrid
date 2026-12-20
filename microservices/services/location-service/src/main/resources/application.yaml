@@ -1,0 +1,24 @@
+server:
+  port: 5004
+
+spring:
+  application:
+    name: location-service
+
+  config:
+    import: optional:file:../../../../.env[.properties]
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/aerogrid_location_db
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD}
+
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
