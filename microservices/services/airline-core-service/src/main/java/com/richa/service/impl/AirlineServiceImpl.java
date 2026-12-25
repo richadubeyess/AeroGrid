@@ -3,9 +3,13 @@ package com.richa.service.impl;
 
 
 
+import com.richa.enums.AirlineStatus;
+import com.richa.mapper.AirlineMapper;
 import com.richa.model.Airline;
+import com.richa.payload.request.AirlineRequest;
 import com.richa.payload.response.AirlineDropdownItem;
 import com.richa.payload.response.AirlineResponse;
+import com.richa.repository.AirlineRepository;
 import com.richa.service.AirlineService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.Page;
@@ -20,6 +24,7 @@ import java.util.List;
 public class AirlineServiceImpl implements AirlineService {
 
     private final AirlineRepository airlineRepository;
+
 
     @Override
     public AirlineResponse createAirline(AirlineRequest request, Long ownerId) {
