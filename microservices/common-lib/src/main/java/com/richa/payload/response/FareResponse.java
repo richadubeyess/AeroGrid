@@ -60,7 +60,9 @@ public class FareResponse {
 
     // Relationships
     private Long fareRulesId;
-    private FareRulesResponse fareRules;
+    private
+
+    FareRulesResponse fareRules;
     private BaggagePolicyResponse baggagePolicy;
 
     // Audit
