@@ -7,6 +7,7 @@ import com.richa.payload.response.AircraftResponse;
 import com.richa.payload.response.AirlineResponse;
 import com.richa.payload.response.AirportResponse;
 import com.richa.payload.response.FlightResponse;
+import com.richa.repository.FlightRepository;
 import com.richa.service.FlightService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.Page;
