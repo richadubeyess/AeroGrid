@@ -1,6 +1,9 @@
 package com.richa.service.impl;
 
+import com.richa.client.AirlineClient;
+import com.richa.client.LocationClient;
 import com.richa.enums.FlightStatus;
+import com.richa.mapper.FlightMapper;
 import com.richa.model.Flight;
 import com.richa.payload.request.FlightRequest;
 import com.richa.payload.response.AircraftResponse;

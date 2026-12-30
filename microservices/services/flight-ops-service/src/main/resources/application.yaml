@@ -2,7 +2,7 @@ spring:
   application:
     name: flight-ops-service
 server:
-  port: 5005
+  port: 5011
 
   config:
     import: optional:file:../../../../.env[.properties]
