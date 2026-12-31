@@ -66,7 +66,7 @@
 				<version>3.5.1</version>
 				<configuration>
 					<to>
-						<image>richa/yt-gds-service-registry:1.0.0</image>
+						<image>richa/gds-service-registry:1.0.0</image>
 					</to>
 				</configuration>
 			</plugin>

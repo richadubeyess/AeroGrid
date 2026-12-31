@@ -30,7 +30,7 @@
 
 	<dependencies>
 		<dependency>
-			<groupId>com.zosh</groupId>
+			<groupId>com.richa</groupId>
 			<artifactId>common-lib</artifactId>
 			<version>${project.version}</version>
 		</dependency>
@@ -92,7 +92,7 @@
 				<version>3.5.1</version>
 				<configuration>
 					<to>
-						<image>richa/yt-gds-api-gateway:1.0.0</image>
+						<image>richa/gds-api-gateway:1.0.0</image>
 					</to>
 				</configuration>
 			</plugin>

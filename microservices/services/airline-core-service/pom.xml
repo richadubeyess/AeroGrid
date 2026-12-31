@@ -94,7 +94,7 @@
 				<version>3.5.1</version>
 				<configuration>
 					<to>
-						<image>richa/yt-gds-airline:1.0.0</image>
+						<image>richa/gds-airline:1.0.0</image>
 					</to>
 				</configuration>
 			</plugin>

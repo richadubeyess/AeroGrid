@@ -12,6 +12,11 @@ spring:
     username: ${DB_USERNAME:root}
     password: ${DB_PASSWORD}
 
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:localhost:9092}
+    consumer:
+      group-id: booking-service-group
+
   jpa:
     hibernate:
       ddl-auto: update

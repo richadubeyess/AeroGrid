@@ -1,7 +1,7 @@
 package com.richa.config;
 
 
-import com.zosh.enums.UserRole;
+import com.richa.enums.UserRole;
 import org.springframework.cloud.gateway.server.mvc.filter.CircuitBreakerFilterFunctions;
 import org.springframework.cloud.gateway.server.mvc.filter.LoadBalancerFilterFunctions;
 import org.springframework.cloud.gateway.server.mvc.handler.GatewayRouterFunctions;

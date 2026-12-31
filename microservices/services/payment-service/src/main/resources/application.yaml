@@ -20,6 +20,8 @@ spring:
       hibernate:
         format_sql: true
 
+  kafka:
+    bootstrap-servers: localhost:9092
 razorpay:
   key:
     id: ${RAZORPAY_KEY_ID}
