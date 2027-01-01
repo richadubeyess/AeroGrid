@@ -1,3 +1,4 @@
+
 package com.richa.model;
 
 import jakarta.persistence.*;
@@ -15,12 +16,13 @@ import java.util.List;
 @Setter
 @EntityListeners(AuditingEntityListener.class)
 public class FlightInstanceCabin {
+
     @Id
     @GeneratedValue(strategy = GenerationType.AUTO)
     private Long id;
 
     @Column(nullable = false)
-    private Long FlightInstanceId;
+    private Long flightInstanceId;
 
     @ManyToOne
     private CabinClass cabinClass;
@@ -28,13 +30,13 @@ public class FlightInstanceCabin {
     @Column(nullable = false)
     private Integer totalSeats;
 
-
     private Integer bookedSeats;
 
-    private List<SeatInstance> seats=new ArrayList<>();
+    @Builder.Default
+    @Transient
+    private List<SeatInstance> seats = new ArrayList<>();
 
     public Integer getAvailableSeats() {
-        return totalSeats-bookedSeats;
+        return totalSeats - (bookedSeats == null ? 0 : bookedSeats);
     }
-
 }
